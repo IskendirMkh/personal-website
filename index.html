@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en" data-title-key="meta.site.title">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Iskendir Makhanbet — Personal Portfolio</title>
+  <meta name="description" content="Personal portfolio of Iskendir Makhanbet — Information Systems student, projects and plans.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%231f6f6b'/%3E%3Ctext x='16' y='22' font-family='Georgia' font-size='17' fill='white' text-anchor='middle'%3EI%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="css/style.css">
+  <meta property="og:image" content="https://bolt.new/static/og_default.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://bolt.new/static/og_default.png">
+</head>
+<body>
+  <a class="skip-link" href="#main" data-i18n="skip.link">Skip to main content</a>
+  <header class="site-header">
+    <div class="site-header__inner">
+      <a class="brand" href="index.html">
+        <span class="brand__mark" aria-hidden="true">IM</span>
+        <span class="brand__name" data-i18n="brand.name">Iskendir Makhanbet</span>
+      </a>
+      <div class="header-tools">
+        <div class="lang-switch" role="group" aria-label="Choose the site language" data-i18n-aria-label="lang.aria">
+          <button type="button" data-lang-button="kk" aria-pressed="false" data-i18n="lang.kk">Қазақша</button>
+          <button type="button" data-lang-button="ru" aria-pressed="false" data-i18n="lang.ru">Русский</button>
+          <button type="button" data-lang-button="en" aria-pressed="true" data-i18n="lang.en">English</button>
+        </div>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" data-menu-toggle aria-label="Open or close the menu" data-i18n-aria-label="nav.menu.aria">
+          <span aria-hidden="true"></span>
+          <span aria-hidden="true"></span>
+          <span aria-hidden="true"></span>
+        </button>
+      </div>
+      <nav class="site-nav" id="site-nav" data-site-nav aria-label="Main navigation" data-i18n-aria-label="nav.label">
+        <ul class="site-nav__list">
+          <li><a href="index.html" aria-current="page" data-i18n="nav.home">Home</a></li>
+          <li><a href="education.html" data-i18n="nav.education">Education</a></li>
+          <li><a href="about.html" data-i18n="nav.about">About</a></li>
+          <li><a href="projects.html" data-i18n="nav.projects">Projects</a></li>
+          <li><a href="plans.html" data-i18n="nav.plans">Plans</a></li>
+          <li><a href="contact.html" data-i18n="nav.contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="site-main" id="main">
+    <section class="section hero" data-reveal>
+      <span class="kicker" data-i18n="home.kicker">Personal portfolio</span>
+      <h1 data-i18n="home.h1">Hello, I am Iskendir Makhanbet</h1>
+      <p class="lead" data-i18n="home.intro.p1">I am a 3rd-year student of Information Systems at Kazakh-British Technical University (KBTU) in Almaty.</p>
+      <p data-i18n="home.intro.p2">Here you will find pages about my education, projects and interests.</p>
+      <div class="hero__actions">
+        <a class="button button--primary" href="projects.html" data-i18n="home.cta">See my projects</a>
+        <a class="button button--ghost" href="contact.html" data-i18n="home.contact.cta">Contact me</a>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="card-grid card-grid--3">
+        <article class="card" data-reveal>
+          <h3 data-i18n="home.cards.education.title">Education</h3>
+          <p data-i18n="home.cards.education.text">Abai school, Kyzylorda — graduated in 2024. Now studying at KBTU.</p>
+          <a href="education.html" data-i18n="nav.education">Education</a>
+        </article>
+        <article class="card" data-reveal>
+          <h3 data-i18n="home.cards.projects.title">Projects</h3>
+          <p data-i18n="home.cards.projects.text">Campus room availability checker, expense tracker and a hotel booking system.</p>
+          <a href="projects.html" data-i18n="nav.projects">Projects</a>
+        </article>
+        <article class="card" data-reveal>
+          <h3 data-i18n="home.cards.plans.title">Plans</h3>
+          <p data-i18n="home.cards.plans.text">A trip to the USA in 2027 and looking for an internship in my field.</p>
+          <a href="plans.html" data-i18n="nav.plans">Plans</a>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="site-footer__inner">
+      <div>
+        <p class="site-footer__title" data-i18n="brand.name">Iskendir Makhanbet</p>
+        <p data-i18n="footer.about">Personal portfolio. Information Systems, KBTU, Almaty.</p>
+        <p><a href="mailto:iskendir.makhanbet@gmail.com">iskendir.makhanbet@gmail.com</a></p>
+        <p><a href="https://github.com/IskendirMkh" rel="noopener">github.com/IskendirMkh</a></p>
+      </div>
+      <div>
+        <p class="site-footer__title" data-i18n="footer.langs">Site languages</p>
+        <p data-i18n="footer.built">Built with HTML, CSS and JavaScript</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/i18n.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
