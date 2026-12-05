@@ -115,7 +115,7 @@ a:hover {
 }
 
 .site-header__inner {
-  max-width: 1040px;
+  max-width: 1240px;
   margin: 0 auto;
   padding: 0 var(--space-2);
   min-height: var(--header-height);
@@ -163,7 +163,7 @@ a:hover {
   flex-direction: column;
   gap: 2px;
   position: absolute;
-  top: var(--header-height);
+  top: 100%;
   left: 0;
   right: 0;
   background: var(--color-surface);
@@ -680,22 +680,6 @@ p {
   .site-main {
     padding: var(--space-6) var(--space-3) var(--space-6);
   }
-  .site-nav__list {
-    position: static;
-    display: flex !important;
-    flex-direction: row;
-    gap: 4px;
-    background: transparent;
-    border: none;
-    box-shadow: none;
-    padding: 0;
-  }
-  .menu-toggle {
-    display: none;
-  }
-  .brand__name {
-    max-width: none;
-  }
   .card-grid--3 {
     grid-template-columns: repeat(3, 1fr);
   }
@@ -707,5 +691,50 @@ p {
 @media (min-width: 640px) and (max-width: 879px) {
   .card-grid--3 {
     grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* Desktop navigation: only when there is room for all items in one line
+   (Kazakh and Russian labels are longer than English ones). */
+@media (min-width: 1180px) {
+  .site-nav__list {
+    position: static;
+    display: flex !important;
+    flex-direction: row;
+    gap: 4px;
+    background: transparent;
+    border: none;
+    box-shadow: none;
+    padding: 0;
+  }
+  .site-nav__list a {
+    white-space: nowrap;
+  }
+  .menu-toggle {
+    display: none;
+  }
+  .brand__name {
+    max-width: none;
+  }
+}
+
+/* Small phones: the language switch and the menu button move to a second
+   row, so nothing goes off screen at 360-400px. */
+@media (max-width: 639px) {
+  .site-header__inner {
+    flex-wrap: wrap;
+    row-gap: 6px;
+    padding-top: 8px;
+    padding-bottom: 8px;
+  }
+  .brand {
+    width: 100%;
+  }
+  .brand__name {
+    max-width: none;
+  }
+  .header-tools {
+    width: 100%;
+    justify-content: space-between;
   }
 }
