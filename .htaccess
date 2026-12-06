@@ -1,0 +1,9 @@
+# Serve all text files as UTF-8 (Kazakh and Russian letters)
+AddDefaultCharset UTF-8
+AddCharset UTF-8 .html .css .js
+
+# Friendly 404 page in three languages
+ErrorDocument 404 /404.html
+
+# Do not list folder contents
+Options -Indexes
