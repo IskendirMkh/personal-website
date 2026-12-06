@@ -44,6 +44,7 @@ const I18N = {
     "home.contact.cta": "Менмен байланысу",
 
     "education.h1": "Білім",
+    "education.intro": "Менің оқу жолым: мектеп, университет және оқыған пәндерім.",
     "education.uni.title": "Қазақ-Британ техникалық университеті (ҚБТУ)",
     "education.uni.meta": "Ақпараттық жүйелер — 3-курс, Алматы",
     "education.uni.text": "Қазір ақпараттық жүйелер мамандығы бойынша білім аламын. Оқып бітірген пәндерім төменде.",
@@ -155,6 +156,7 @@ const I18N = {
     "home.contact.cta": "Связаться со мной",
 
     "education.h1": "Образование",
+    "education.intro": "Мой путь в учёбе: школа, университет и изученные предметы.",
     "education.uni.title": "Казахстанско-Британский технический университет (КБТУ)",
     "education.uni.meta": "Информационные системы — 3-й курс, Алматы",
     "education.uni.text": "Сейчас учусь по специальности «Информационные системы». Изученные предметы перечислены ниже.",
@@ -266,6 +268,7 @@ const I18N = {
     "home.contact.cta": "Contact me",
 
     "education.h1": "Education",
+    "education.intro": "My path in education: school, university and the subjects I have completed.",
     "education.uni.title": "Kazakh-British Technical University (KBTU)",
     "education.uni.meta": "Information Systems — 3rd year, Almaty",
     "education.uni.text": "I am currently studying Information Systems. The subjects I have completed are listed below.",
