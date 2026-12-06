@@ -113,6 +113,11 @@ const I18N = {
     "contact.privacy.title": "Құпиялық",
     "contact.privacy.text": "Бұл сайт локальды сақтағышта (localStorage) тек таңдалған тілді сақтайды. Cookie және трафик бақылау қолданылмайды. Менің телефон нөмірім, мекенжайым және бағаларым жарияланбайды.",
 
+    "notfound.title": "Бет табылмады",
+    "notfound.h1": "Бет табылмады",
+    "notfound.text": "Бұл бет жоқ немесе басқа жерге көшірілген. Мәзірді пайдаланыңыз немесе басты бетке оралыңыз.",
+    "notfound.home": "Басты бетке оралу",
+
     "footer.about": "Жеке портфолио. Ақпараттық жүйелер, ҚБТУ, Алматы.",
     "footer.built": "HTML, CSS және JavaScript көмегімен жасалды",
     "footer.langs": "Сайт тілдері"
@@ -225,6 +230,11 @@ const I18N = {
     "contact.privacy.title": "Конфиденциальность",
     "contact.privacy.text": "Этот сайт сохраняет в localStorage только выбранный язык. Cookie и трекинг не используются. Мой телефон, адрес и оценки не публикуются.",
 
+    "notfound.title": "Страница не найдена",
+    "notfound.h1": "Страница не найдена",
+    "notfound.text": "Такой страницы нет или она была перемещена. Воспользуйтесь меню или вернитесь на главную.",
+    "notfound.home": "Вернуться на главную",
+
     "footer.about": "Личное портфолио. Информационные системы, КБТУ, Алматы.",
     "footer.built": "Сделано с помощью HTML, CSS и JavaScript",
     "footer.langs": "Языки сайта"
@@ -336,6 +346,11 @@ const I18N = {
     "contact.form.error.message": "Please enter a message.",
     "contact.privacy.title": "Privacy",
     "contact.privacy.text": "This site stores only your language choice in localStorage. It uses no cookies or tracking, and does not publish my phone number, address or grades.",
+
+    "notfound.title": "Page not found",
+    "notfound.h1": "Page not found",
+    "notfound.text": "This page does not exist or was moved. Please use the menu or go back to the home page.",
+    "notfound.home": "Go to the home page",
 
     "footer.about": "Personal portfolio. Information Systems, KBTU, Almaty.",
     "footer.built": "Built with HTML, CSS and JavaScript",

@@ -738,3 +738,10 @@ p {
     justify-content: space-between;
   }
 }
+
+/* Card titles on the home page are h2 (correct heading order after h1)
+   but keep the smaller size they had as h3. */
+.card__title {
+  font-size: 1.15rem;
+  margin-top: 0;
+}
