@@ -36,6 +36,11 @@ stylesheet and two JavaScript files.
   `<html lang>`.
 - Encoding is UTF-8; Kazakh text must render correctly everywhere.
 - Styling belongs in `css/style.css` only. Behaviour belongs in `js/main.js`.
+- Each page uses its own keys (`education.intro`, `projects.intro` ...);
+  never reuse another page's key for a subtitle.
+- Headings follow the page structure (h1, then h2); size is set with classes.
+- After changing CSS or JS, raise `?v=N` in all HTML files.
+- `404.html` must keep absolute paths (`/css/...`, `/js/...`).
 
 ## Acceptance criteria
 
