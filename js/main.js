@@ -69,7 +69,10 @@
 
     var titleKey = document.documentElement.getAttribute("data-title-key");
     if (titleKey && typeof dict[titleKey] === "string") {
-      document.title = dict[titleKey];
+      // Keep the site name in the tab title in every language
+      var brand = dict["brand.name"];
+      var title = dict[titleKey];
+      document.title = title.indexOf(brand) === -1 ? title + " — " + brand : title;
     }
 
     var descKey = I18N_META_KEY_BY_PAGE[getPageName()];
